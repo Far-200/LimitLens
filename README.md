@@ -1,2 +1,5 @@
 # LimitLens
-Your remaining AI allowance, measured with questionable scientific precision.
+## This project consumed part of the limit it was created to measure. 🥀
+
+
+coming soon....
